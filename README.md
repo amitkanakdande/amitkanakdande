@@ -2,12 +2,13 @@
 🚀 AWS DevOps Infrastructure Engineer  
 
 Experienced IT Professional with 10+ years of total experience, including 4 years in DevOps.  
-Specializing in automation, CI/CD, and cloud-native solutions using Terraform, GitHub Actions, and AWS-native services.
+I started my career as a **Linux Web Hosting Engineer**, later transitioned into the **Monitoring domain**, and today I work as an **Infrastructure Cloud Engineer** specializing in automation, CI/CD, and cloud-native solutions.
 
 ---
 
 ## 🧑‍💻 Skills
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-623CE4?logo=terraform&logoColor=white)
@@ -30,6 +31,20 @@ Infrastructure as Code with Terraform on AWS
 Automated CI/CD pipeline using GitHub Actions  
 ![Last Commit](https://img.shields.io/github/last-commit/amit-devops/cicd-pipeline)  
 [🔗 View Repository](https://github.com/amit-devops/cicd-pipeline)
+
+---
+
+## 📚 Knowledge Base (DevOps Notes)
+
+I’m building a public repository of my **DevOps learnings and best practices**:
+- Linux administration & troubleshooting  
+- Git workflows (merge vs rebase, revert vs reset)  
+- CI/CD patterns (prechecks, linting, Terraform plan)  
+- AWS automation with Python boto3  
+- Monitoring strategies & tools  
+- Infrastructure troubleshooting guides  
+
+👉 [Explore my DevOps Notes](https://github.com/amitkanakdande/devops-notes)
 
 ---
 
