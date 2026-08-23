@@ -27,3 +27,7 @@ I started my career as a **Linux Web Hosting Engineer**, later transitioned into
 ## 🌐 Connect with Me
 - 💼 [LinkedIn](www.linkedin.com/in/amit-magare-kanakdande-a9466bb5)
 - 📂 [Portfolio Site](https://amitkanakdande.github.io)
+
+## 🌐 Connect with Me
+- 💼 [LinkedIn](www.linkedin.com/in/amitkanakdande)
+- 📂 [Portfolio Site](https://amitkanakdande.github.io)
