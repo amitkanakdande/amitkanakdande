@@ -23,6 +23,4 @@ Experienced IT Professional with **10+ years of total experience**, including **
 
 ### 🌐 Connect with Me
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/amitkanakdande)
-[<img src="https://img.shields.io/badge/Portfolio-FF9900?style=for-the-badge&logo=googlesheets&logoColor=white" />](https://amitkanakdande.github.io)
-
 </div>
